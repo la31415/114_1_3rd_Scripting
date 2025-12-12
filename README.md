@@ -127,12 +127,26 @@ CREATE TABLE books (
 );
 ```
 
-## 截圖
-    1.uvicorn 啟動畫面
-    ![啟動畫面](imgs/start.png)
-    2.Swagger UI
-    ![Swagger UI](imgs/swagger.png)
-    3.ReDoc
-    ![ReDoc](imgs/redoc.png)
-    4.Postman 測試
-    ![Postman 測試](postman_test.png)
+
+##
+ 截圖
+
+###
+ 1. uvicorn 啟動畫面
+
+![啟動畫面](imgs/start.png)
+
+###
+ 2. Swagger UI
+
+![Swagger UI](imgs/swagger.png)
+
+###
+ 3. ReDoc
+
+![ReDoc](imgs/redoc.png)
+
+###
+ 4. Postman 測試
+
+![Postman 測試](imgs/postman_test.png)
