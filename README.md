@@ -129,10 +129,10 @@ CREATE TABLE books (
 
 ## 截圖
     1.uvicorn 啟動畫面
-    <img src="imgs/start.png" alt="uvicorn 啟動畫面" >
+    ![啟動畫面](imgs/start.png)
     2.Swagger UI
-    <img src="imgs/swagger.png" alt="Swagger UI" >
+    ![Swagger UI](imgs/swagger.png)
     3.ReDoc
-    <img src="imgs/redoc.png" alt="ReDoc" >
+    ![ReDoc](imgs/redoc.png)
     4.Postman 測試
-    <img src="postman_test.jpg" alt="Postman 測試" >
+    ![Postman 測試](postman_test.png)
